@@ -13,21 +13,21 @@ jlink ob 烧写器驱动安装：
 ***
 
 
-硬件连接：
-jlink  ---     5v ----  1/2脚 ---   SD16WU
-            地 ----  3/4脚
-       SWDIO ---- 11脚
-       SWCLK ---- 12脚
+硬件连接：   
+jlink  ---        5v ---- 1/2脚  ---   SD16WU  
+           地 ---- 3/4脚  
+        SWDIO ---- 11脚  
+        SWCLK ---- 12脚  
 
 ***
 
-读取固件：
+读取固件：  
 点击 开始菜单\SEGGER - J-Link V7.96a\J-Flash V7.96a，打开J-Flash V7.96a
-
-File  -  New project，
-Target device，点右边  ...  ，
-Device 栏输入  GD32F450，在下面列表里双击选取 GD32F450II
-点  OK
+  
+File  -  New project，  
+Target device，点右边  ...  ，  
+Device 栏输入  GD32F450，在下面列表里双击选取 GD32F450II  
+点  OK  
 
 Target  -  Manual Programming  -  Read back  -  Entire chip
 
