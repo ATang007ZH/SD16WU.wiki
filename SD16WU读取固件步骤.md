@@ -1,5 +1,10 @@
 SD16WU读取固件步骤如下，如能读出，希望分享你读出的固件：
-
+***
+准备：  
+1. SWD烧写器。我买的这款：pdd搜“jlink-ob下载器 。带虚拟串口。STLINK、DAPLINK”  
+![alt](https://github.com/ATang007ZH/SD16WU/blob/main/%E5%87%86%E5%A4%87/jlink-ob%E7%83%A7%E5%86%99%E5%99%A8.jpg?raw=true)
+2. 15p FPC软排线转接板。我买的[这款](https://item.taobao.com/item.htm?id=643820589305)  
+![alt](https://github.com/ATang007ZH/SD16WU/blob/main/%E5%87%86%E5%A4%87/15pfpc%E8%BD%AC%E6%8E%A5%E6%9D%BF.jpg?raw=true)
 
 ***
 
